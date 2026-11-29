@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**Manobhiram2006/Manobhiram2006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Yenduri Manobhi Ram 👋
 
-Here are some ideas to get you started:
+### Computer Science Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about software development and building practical projects. Currently learning and improving my programming and web development skills.
+
+### 💻 Technical Skills
+- **Languages:** Python, Java, SQL
+- **Frontend:** HTML, CSS, JavaScript, React, Bootstrap
+- **Database:** MongoDB
+- **Tools:** Git, GitHub, VS Code
+
+### 🚀 Projects
+- Alzheimer's Disease Classification Using EEG and MRI Data
+- Student Management System
+- Personal Portfolio Website
+
+### 📚 Research Publication
+Co-author of a research paper published in IEEE Xplore – ICCES 2026.
+
+### 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/yenduri-manobhi-ram-546753388
+- GitHub: https://github.com/Manobhiram2006

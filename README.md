@@ -28,3 +28,9 @@ Co-author of a research paper published in IEEE Xplore – ICCES 2026.
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Manobhiram2006&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Manobhiram2006&layout=compact&theme=tokyonight)
+
+
+### 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Manobhiram2006&theme=tokyonight)
+
